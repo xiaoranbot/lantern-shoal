@@ -1,0 +1,38 @@
+/* Lantern Shoal page shell: the game itself is one canvas, drawn in render.js. */
+* {
+box-sizing: border-box;
+}
+html,
+body {
+margin: 0;
+min-height: 100%;
+background: #0a1626;
+background-image: radial-gradient(1100px 620px at 50% 18%, #1d3557 0%, #0a1626 68%);
+font-family: Georgia, "Times New Roman", serif;
+}
+#stage {
+min-height: 100vh;
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+gap: 10px;
+padding: 14px;
+}
+#game {
+width: min(1280px, 98vw);
+aspect-ratio: 16 / 9;
+height: auto;
+border-radius: 18px;
+box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(255, 209, 102, 0.25);
+cursor: crosshair;
+user-select: none;
+-webkit-user-select: none;
+touch-action: none;
+}
+#hint {
+margin: 0;
+color: #9fb8cc;
+font-size: 14px;
+text-align: center;
+}
